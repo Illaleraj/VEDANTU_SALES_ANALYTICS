@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: stg_vedantu_sales
+    description: "Staged Vedantu sales"
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+      - name: order_date
+        tests: [not_null]
+
+  - name: mart_revenue
+    description: "Revenue mart aggregated by month/region/channel"

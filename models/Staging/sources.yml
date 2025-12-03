@@ -1,0 +1,7 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: VEDANTU_SALE_SCHEMA
+    tables:
+      - name: vedantu_sales_raw
